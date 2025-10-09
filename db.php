@@ -7,7 +7,8 @@ $dbName = 'assignment';
 $username = 'root';
 $password = '22334455';
 
-$dsn = "mysql:host={$host};port={$port};dbname={$dbName};charset=utf8";
+// data source name
+$dsn = "mysql:host={$host};port={$port};dbname={$dbName}";
 
 try {
     // Create PDO instance
