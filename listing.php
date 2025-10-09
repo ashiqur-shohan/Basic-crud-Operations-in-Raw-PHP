@@ -3,6 +3,8 @@ require('db.php'); // existing DB connection file
 
 // Fetch all users from database
 $sql = "SELECT * FROM user ORDER BY id DESC";
+//query function prepares and executes internally in one call
+//Not safe for user input, but here it's fine as there is no user input
 $stmt = $pdo->query($sql);
 $users = $stmt->fetchAll(PDO::FETCH_ASSOC);
 ?>
