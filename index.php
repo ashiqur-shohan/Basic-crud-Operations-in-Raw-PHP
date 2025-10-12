@@ -55,7 +55,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['submit'])) {
 
   <div>   
     <div class="flex justify-end ">
-      <button class=" mt-6 mr-6 border-2 border-primary text-primary hover:bg-primary hover:text-primary-foreground font-bold uppercase cursor-pointer rounded-md  p-2" type="submit"> View All User </button>
+      <a class=" mt-6 mr-6 border-2 border-primary text-primary hover:bg-primary hover:text-primary-foreground font-bold uppercase cursor-pointer rounded-md  p-2" href="listing.php"> View All User </a>
     </div>
     <form method="POST"
         class="max-w-3xl mx-auto mt-10 p-8 bg-white shadow-xl rounded-2xl border border-gray-200 space-y-6">
